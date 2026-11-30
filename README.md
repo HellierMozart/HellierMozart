@@ -11,7 +11,7 @@
 
 <br>
 
-## 🚀 Sobre mim / About Me
+## 🚀 Sobre mim:
 
 Sou estudante de **Análise e Desenvolvimento de Sistemas** e representante de turma, em constante aprendizado e aprimoramento na área de tecnologia. Tenho aprofundado meus conhecimentos em desenvolvimento backend e web, com foco em **Java, Spring Boot, APIs RESTful, SQL, Docker e microsserviços**, além de explorar áreas como **Inteligência Artificial, Ciência de Dados e Machine Learning**. Busco aplicar esses conhecimentos no desenvolvimento de soluções tecnológicas, na automatização de processos e na resolução de problemas.
 
@@ -19,7 +19,7 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas** e representante de t
 
 <br>
 
-## 🎓 Formação e Estudos / Education and Studies
+## 🎓 Formação e Estudos:
 
 - 🎓 Cursando **Análise e Desenvolvimento de Sistemas** – Universidade Projeção.
 - ☕ **Java:** linguagem de programação e desenvolvimento backend.
@@ -34,7 +34,7 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas** e representante de t
 
 <br>
 
-## 🏅 Certificações / Certifications
+## 🏅 Certificações:
 
 <a href="https://www.credly.com/badges/b5034b7c-c5ae-4215-acc0-01163445f706/linked_in" target="_blank">
   <img src="https://img.shields.io/badge/MongoDB-Overview%3A%20Core%20Concepts%20and%20Architecture-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB Overview: Core Concepts and Architecture"/>
@@ -44,7 +44,7 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas** e representante de t
 
 <br>
 
-## 📚 Cursos Complementares / Additional Education
+## 📚 Cursos Complementares:
 
 - 💻 **Formação em Programação – Alura:** Lógica de Programação, SQL, JavaScript e HTML.
 - ⚙️ **Arquitetura Backend e Microsserviços:** Spring Boot, Docker, API Gateway, JWT, Swagger e JPA.
@@ -55,7 +55,7 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas** e representante de t
 
 <br>
 
-## 🔗 Vamos nos conectar / Let's Connect
+## 🔗 Dados de contato:
 
 <div style="display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-bottom: 20px;">
 
@@ -68,7 +68,7 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas** e representante de t
 </a>
 
 <a href="mailto:Mozarttech00@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-Mail"/>
 </a>
 
 </div>
