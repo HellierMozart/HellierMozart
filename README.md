@@ -50,7 +50,7 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas** e representante de t
 
 <br>
 
-## 🔗 Dados de contato:##
+## 🔗 Dados de contato:
        Contact details:
 
 <div style="display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-bottom: 20px;">
