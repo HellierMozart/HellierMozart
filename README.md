@@ -75,7 +75,7 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas** e representante de t
 </a>
 
 <a href="mailto:Mozarttech00@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-Mail"/>
+  <img src="https://img.shields.io/badge/E--mail-87CEEB?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail">
 </a>
 
 </div>
