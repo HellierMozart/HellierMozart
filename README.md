@@ -38,17 +38,6 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas** e representante de t
 
 <br>
 
-## 🏅 Certificações:
-       Certifications
-
-<a href="https://www.credly.com/badges/b5034b7c-c5ae-4215-acc0-01163445f706/linked_in" target="_blank">
-  <img src="https://img.shields.io/badge/MongoDB-Overview%3A%20Core%20Concepts%20and%20Architecture-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB Overview: Core Concepts and Architecture"/>
-</a>
-
-<hr style="border: 1px solid #0078d4;"/>
-
-<br>
-
 ## 📚 Cursos Complementares:
        Additional Education
 
